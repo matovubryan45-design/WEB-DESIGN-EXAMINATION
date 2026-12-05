@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UNEB Candidate Help Desk</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="timetable.html">Timetable</a></li>
+                <li><a href="helpdesk.html">Help Desk</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <h2>Candidate and Parent Help Desk</h2>
+
+        <p>
+            Use the form below to submit your examination enquiry.
+            All compulsory fields must be completed.
+        </p>
+
+        <form action="#" method="post">
+
+            <!-- Full Name -->
+            <label for="fullname">Full Name:</label>
+
+            <input
+                type="text"
+                id="fullname"
+                name="fullname"
+                required
+            >
+
+            <!-- Email -->
+            <label for="email">Email Address:</label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                required
+            >
+
+            <!-- Telephone -->
+            <label for="telephone">Telephone Number:</label>
+
+            <input
+                type="tel"
+                id="telephone"
+                name="telephone"
+                required
+            >
+
+            <!-- UACE Index Number -->
+            <label for="index">UACE Index Number:</label>
+
+            <!-- Pattern: U followed by 9 digits.
+                 Example: U123456789.
+                 This is an illustrative format for this prototype. -->
+
+            <input
+                type="text"
+                id="index"
+                name="index"
+                pattern="U[0-9]{9}"
+                placeholder="U123456789"
+                title="Enter U followed by 9 digits"
+                required
+            >
+
+            <!-- District Selection -->
+            <label for="district">Select Your District:</label>
+
+            <select id="district" name="district" required>
+
+                <option value="">Choose District</option>
+                <option value="Kampala">Kampala</option>
+                <option value="Gulu">Gulu</option>
+                <option value="Wakiso">Wakiso</option>
+                <option value="Mbarara">Mbarara</option>
+                <option value="Lira">Lira</option>
+                <option value="Jinja">Jinja</option>
+
+            </select>
+
+            <!-- Type of Person -->
+            <p>Who are you?</p>
+
+            <input type="radio" id="candidate"
+                   name="person" value="Candidate" required>
+
+            <label for="candidate">Candidate</label>
+
+            <input type="radio" id="parent"
+                   name="person" value="Parent">
+
+            <label for="parent">Parent</label>
+
+            <input type="radio" id="school"
+                   name="person" value="School">
+
+            <label for="school">School</label>
+
+            <!-- Enquiry Topics -->
+            <p>Choose your enquiry topic:</p>
+
+            <input type="checkbox" id="timetable"
+                   name="topic[]" value="Timetable">
+
+            <label for="timetable">Examination Timetable</label>
+
+            <input type="checkbox" id="rules"
+                   name="topic[]" value="Examination Rules">
+
+            <label for="rules">Examination Rules</label>
+
+            <input type="checkbox" id="malpractice"
+                   name="topic[]" value="Malpractice">
+
+            <label for="malpractice">Examination Malpractice</label>
+
+            <input type="checkbox" id="results"
+                   name="topic[]" value="Results">
+
+            <label for="results">Results</label>
+
+            <input type="checkbox" id="other"
+                   name="topic[]" value="Other">
+
+            <label for="other">Other</label>
+
+            <!-- Message -->
+            <label for="message">Your Message:</label>
+
+            <textarea
+                id="message"
+                name="message"
+                rows="6"
+                required
+            ></textarea>
+
+            <!-- Submit Button -->
+            <button type="submit">Submit Enquiry</button>
+
+        </form>
+
+        <br>
+
+        <!-- Official UNEB Website Button -->
+        <a href="https://uneb.ac.ug"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <button type="button">UNEB SITE</button>
+
+        </a>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 UNEB UACE Candidate Support Portal.</p>
+    </footer>
+
+</body>
+
+</html>

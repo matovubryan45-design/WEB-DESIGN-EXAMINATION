@@ -1,0 +1,171 @@
+
+/* GLOBAL WEBSITE STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f5f8;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* HEADER STYLING */
+
+header {
+    background-color: #12345a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    color: white;
+}
+
+/* NAVIGATION STYLING */
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0;
+    margin: 15px 0 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+}
+
+nav ul li a:hover {
+    color: #ffcc00;
+}
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 20px;
+    background-color: white;
+}
+
+/* HEADING STYLING */
+
+h2, h3 {
+    color: #12345a;
+}
+
+/* SECTION STYLING */
+
+section, article {
+    margin-bottom: 25px;
+    padding: 15px;
+}
+
+/* SQUARE BULLET POINTS */
+
+.square-list {
+    list-style-type: square;
+}
+
+/* TABLE STYLING */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+caption {
+    font-weight: bold;
+    padding: 12px;
+    color: #12345a;
+}
+
+th, td {
+    border: 1px solid #777777;
+    padding: 12px;
+    text-align: left;
+}
+
+thead th {
+    background-color: #12345a;
+    color: white;
+    font-weight: bold;
+}
+
+/* ALTERNATING ROW COLOURS */
+
+tbody tr:nth-child(even) {
+    background-color: #e8eef5;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+/* FORM STYLING */
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #999999;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #12345a;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #245b8e;
+}
+
+/* FOOTER STYLING */
+
+footer {
+    background-color: #12345a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 600px) {
+
+    nav ul {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    main {
+        padding: 10px;
+        margin: 10px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 6px;
+    }
+
+}
